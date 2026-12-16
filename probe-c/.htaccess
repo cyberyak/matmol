@@ -1,0 +1,3 @@
+<If "%{REQUEST_URI} =~ m#^/probe-c/#">
+Header set Cache-Control "public, max-age=600"
+</If>

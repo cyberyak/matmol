@@ -1,0 +1,6 @@
+<IfModule mod_headers.c>
+Header set X-Probe "headers"
+</IfModule>
+<IfModule mod_expires.c>
+ErrorDocument 404 "expires"
+</IfModule>
